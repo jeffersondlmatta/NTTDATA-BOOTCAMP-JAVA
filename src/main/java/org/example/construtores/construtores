@@ -1,0 +1,19 @@
+
+
+O construtor é um metodo de inicialização da classe
+Deve ter o mesmo nome da classe
+podemso ter mais de 1 construtor, desde que sejam diferentes
+
+
+public class Main {
+  int x;
+
+  public Main() {
+   sout("hello")
+  }
+  public Main(int x) {
+      x = 5;
+    }
+
+
+}
